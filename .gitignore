@@ -1,51 +1,25 @@
-# Python
+# Python cache
 __pycache__/
-*.py[cod]
-*.pyo
-*.pyd
+*.pyc
 
-# Virtual environments
-.venv/
+# Virtual environment
+venv_new/
 venv/
-env/
-ENV/
 
-# Environment variables / secrets
-.env
-.env.*
-!.env.example
-
-# Flask / local instance
-instance/
-
-# Uploaded/generated files
-uploads/
+# Outputs
 outputs/
-media/
+uploads/
+models/
 
-# Models
-models/*.onnx
-models/*.zip
-
-# Logs
-*.log
+# Environment variables
+.env
 
 # IDE
 .vscode/
 .idea/
 
-# OS files
+# OS
 .DS_Store
-Thumbs.db
 
-# Build / packaging
-build/
-dist/
-*.egg-info/
-
-# Test / cache tools
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.coverage
-htmlcov/
+# Logs
+*.log
